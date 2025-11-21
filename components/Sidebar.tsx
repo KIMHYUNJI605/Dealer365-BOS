@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from 'react';
 import { SIDEBAR_MENU } from '../constants';
 import { MenuItem } from '../types';
@@ -93,6 +94,9 @@ const SidebarItem: React.FC<{
     return base;
   };
 
+  // Dynamically render icon if it exists
+  const Icon = item.icon;
+
   return (
     <li className="select-none">
       <div 
@@ -104,7 +108,7 @@ const SidebarItem: React.FC<{
         <div className={`flex items-center gap-3 overflow-hidden flex-1 ${isCollapsed ? 'justify-center w-full' : ''}`}>
           
           {/* Icon: Only for Depth 0 */}
-          {item.icon && isDepth0 && (
+          {Icon && isDepth0 && (
             <div className={`
               flex items-center justify-center rounded-lg transition-all duration-200
               ${isCollapsed 
@@ -116,7 +120,7 @@ const SidebarItem: React.FC<{
                       : 'text-neutral-400 group-hover:text-neutral-600') // Expanded & Inactive
               }
             `}>
-              {item.icon}
+              <Icon size={20} />
             </div>
           )}
 

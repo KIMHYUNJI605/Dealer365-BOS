@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Reservation, MenuItem } from './types';
 import { 
   Car, 
@@ -108,12 +108,12 @@ export const MOCK_RESERVATIONS: Reservation[] = [
   },
 ];
 
-// Icons are ONLY for Level 1 items
+// Icons are ONLY for Level 1 items. Passing Components directly.
 export const SIDEBAR_MENU: MenuItem[] = [
   {
     id: 'smart-test-drive',
     label: 'Smart Test Drive',
-    icon: <Car size={20} />,
+    icon: Car,
     children: [
       { id: 'dashboard', label: 'Dashboard' },
       { 
@@ -142,7 +142,7 @@ export const SIDEBAR_MENU: MenuItem[] = [
   {
     id: 'smart-sales-care',
     label: 'Smart Sales Care',
-    icon: <Headset size={20} />,
+    icon: Headset,
     children: [
       { id: 'ssc-dashboard', label: 'Dashboard' },
       { 
@@ -164,32 +164,32 @@ export const SIDEBAR_MENU: MenuItem[] = [
   {
     id: 'dealers',
     label: 'Dealers',
-    icon: <Store size={20} />,
+    icon: Store,
   },
   {
     id: 'distributor',
     label: 'Dealers for distributor',
-    icon: <Building2 size={20} />,
+    icon: Building2,
   },
   {
     id: 'groups',
     label: 'Dealers for dealer groups',
-    icon: <Users size={20} />,
+    icon: Users,
   },
   {
     id: 'editions',
     label: 'Editions',
-    icon: <Layers size={20} />,
+    icon: Layers,
   },
   {
     id: 'org-groups',
     label: 'Organization groups',
-    icon: <Network size={20} />,
+    icon: Network,
   },
   {
     id: 'download',
     label: 'App download',
-    icon: <Smartphone size={20} />,
+    icon: Smartphone,
     children: [
       { id: 'dl-smart-test-drive', label: 'Smart Test Drive' },
       { id: 'dl-smart-sales-care', label: 'Smart Sales Care' },
@@ -198,7 +198,7 @@ export const SIDEBAR_MENU: MenuItem[] = [
   {
     id: 'admin',
     label: 'Administration',
-    icon: <Settings size={20} />,
+    icon: Settings,
     children: [
       { id: 'org-units', label: 'Organization units' },
       { id: 'roles', label: 'Roles' },

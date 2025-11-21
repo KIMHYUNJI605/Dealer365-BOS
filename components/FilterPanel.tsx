@@ -100,7 +100,8 @@ const FilterPanel: React.FC = () => {
 
             {/* Search Button - Aligned to bottom right */}
             <div className="md:col-span-2 flex items-end justify-end">
-              <Button icon={<Search size={16} />} className="w-full md:w-auto">
+              <Button className="w-full md:w-auto">
+                <Search size={16} />
                 SEARCH
               </Button>
             </div>

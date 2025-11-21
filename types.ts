@@ -1,4 +1,3 @@
-import React from 'react';
 
 export interface Reservation {
   id: string;
@@ -17,7 +16,7 @@ export interface Reservation {
 export interface MenuItem {
   id: string;
   label: string;
-  icon?: React.ReactNode;
+  icon?: any;
   children?: MenuItem[];
   isOpen?: boolean;
 }
